@@ -21,3 +21,10 @@ Source: https://github.com/fodorbalint/?tab=repositories
 * Last app update ~9 months ago
 * Instagram (both app and personal) not updated for ~2 years
 * App removed from Apple app store due to cost: http://www.locationconnection.me/?page=economy
+
+## Saturdate
+Reddit Thread: https://www.reddit.com/r/webdev/comments/efbjbt/open_source_dating_app/
+Source: https://gitlab.com/michaelk99/saturdate
+* Two devs
+* Abandoned
+* iOS only?
