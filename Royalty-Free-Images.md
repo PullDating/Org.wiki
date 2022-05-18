@@ -1,3 +1,0 @@
-https://www.pexels.com/
-https://unsplash.com/
-https://pixabay.com/ 
