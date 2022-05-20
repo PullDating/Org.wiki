@@ -1,3 +1,5 @@
+The fundamental goal of this project/organization is to eliminate the monopoly in the online dating space and improve the situation for the people that use them. Keep that in mind in all decisions. 
+***
 # Dont Be Greedy, Don't Be Evil:
 This project is to improve the state of our lives and society at large, it should not be possible for people to co-opt it for profit. If a decision can be interpreted as "Evil" don't do it, it is not worth it. The cost structure should support the primary function of the app, and not collect extra if it's not necessary. 
 # Keep it Simple and Explainable:  
