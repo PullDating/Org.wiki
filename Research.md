@@ -1,7 +1,6 @@
-## Surveys
+## Surveys<br>
 ***
-
-_**Zack conducted survey on 05-20-2022: **_<br>
+Zack conducted survey on 05-20-2022: <br>
 The question that was asked was the person's experience with dating apps.<br>
 out of 15 randomized matches on Kik social app the following are the results: <br>
 1st: Scammer sent fake profile pretending to sell nudes.<br>
@@ -20,6 +19,6 @@ out of 15 randomized matches on Kik social app the following are the results: <b
 14th: Man who was looking for sexting. (didn't answer)<br>
 15th: Porn bot sending phishing link. <br>
 -------------------
-### Reddit Questionaires
-<a href="https://www.reddit.com/r/Tinder/comments/utw8qz/whats_your_ideal_dating_app_and_what_do_you_hate/?utm_source=share&utm_medium=web2x&context=3">r/tinder What's your ideal dating app? and what do you hate about existing ones?</a><br/>
+## Reddit Questionaires
+<a href="https://www.reddit.com/r/Tinder/comments/utw8qz/whats_your_ideal_dating_app_and_what_do_you_hate/?utm_source=share&utm_medium=web2x&context=3">r/tinder: What's your ideal dating app? and what do you hate about existing ones?</a><br/>
 <a href="https://www.reddit.com/r/dating/comments/uuey9y/what_do_you_like_and_dislike_about_online_dating/?utm_source=share&utm_medium=web2x&context=3">r/dating: What do you like and dislike about online dating?</a><br/>
