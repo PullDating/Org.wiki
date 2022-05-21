@@ -19,3 +19,6 @@ out of 15 randomized matches on Kik social app the following are the results: <b
 13th: Man 47 USA, NY: answered: Fake profiles are bad, would be nice if it would be easier to communicate with someone.<br> 
 14th: Man who was looking for sexting. (didn't answer)<br>
 15th: Porn bot sending phishing link. <br>
+## Reddit Questionaires
+<a href="https://www.reddit.com/r/Tinder/comments/utw8qz/whats_your_ideal_dating_app_and_what_do_you_hate/?utm_source=share&utm_medium=web2x&context=3">r/tinder: What's your ideal dating app? and what do you hate about existing ones?</a><br/>
+<a href="https://www.reddit.com/r/dating/comments/uuey9y/what_do_you_like_and_dislike_about_online_dating/?utm_source=share&utm_medium=web2x&context=3">r/dating: What do you like and dislike about online dating?</a><br/>
