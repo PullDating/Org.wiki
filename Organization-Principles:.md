@@ -14,5 +14,8 @@ Use modularity is designed when possible and sticks to open-source alternatives 
 There should always be a business continuity plan. The success of the project should never be dependent on the active contribution of any individual. Anyone should be able to leave the project at any time, and the project should continue functioning. User information and the backend technology should be robust and have backups to prevent downtime and loss. Figure out alternatives to core infrastructural components if they fail or go closed source. 
 # Cover Your Ass:
 Take the required steps to do things by the book, and do it right. Make sure that legal issues are taken care of and that liability is directed to the correct places. Read agreements for software we adopt to ensure we can comply properly with the contacts we make. 
+# User Equality
+All of the users are equally valuable as people, and should be treated as such.
+
 
 TBD
