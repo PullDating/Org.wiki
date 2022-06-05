@@ -3,6 +3,10 @@ The idea of an open source dating app is not new. Several existing attempts have
 # Articles, Blog Posts, etc.
 https://www.fsf.org/blogs/community/dating-is-a-free-software-issue
 
+## OKCupid Blog/"OKTrends"
+The older OKCupid blog posts are a rich source of data and explanation for various changes they made over the years:
+https://theblog.okcupid.com/archive
+
 # Discussions
 https://www.reddit.com/r/OkCupid/comments/si188l/considering_how_bad_all_the_commercial_apps_are/ more recent and generally productive, but still unhopeful
 https://www.reddit.com/r/programmingcirclejerk/comments/n4nuhv/are_there_any_foss_dating_apps/
