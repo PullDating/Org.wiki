@@ -46,21 +46,37 @@ Unmatching people will be far more common on this platform than in other apps be
 * removing bad men from the platform is especially important for women's safety and will hopefully attract women to the platform.   
 
 ### Extensive personal and aggregate statistics
-**Description:**
-**Reasoning:**
+**Description:**  
+Within the app there will be a page where you can see your personal statistics including things such as:
+* how many people you have liked
+* how many people have liked you
+* average number of times people like your profile per day
+* what percentage of the people in your area meet your filters
+* what percentage of people's filters in the area you qualify for
+* how many matches you've had
+* The most common feedback your matches have given you  
 
+Users will also be able to view overall statistics:
+* average number of times a profile gets liked per day
+* how different characteristics of a profile impact the chance of being liked
+* how many people are in a given area
+* the gender ratio on the app, and within a local region  
+etc.  
 
+**Reasoning:**  
+People should have the ability to see what is happening, both with their profile and in general. This allows people to determine if the issues they are facing are due to their profile, or due to the general demographics. This promotes transparency and helps show that we are not trying to manipulate the numbers in favour of profit. 
 
+### Automatically hiding inactive profiles  
+**Description:**  
+After a certain amount of time (approximately 3-5 days) without a user logging into the application, their profile will be hidden from the general population. This means that they will no longer be on the swiping queue of the app. Additionally, their current matches will see an indicator that they are inactive. 
+**Reasoning:**  
+Dead profiles make people feel like they are swiping through a ghost town and make it less likely to actually have a match. Thus you want the active part of the app to be full of real, active people.   
 
-### Automatically hiding inactive profiles
-**Description:**
-**Reasoning:**
-
-
-### read receipts & last online indicators
-**Description:**
-**Reasoning:**
-
+### read receipts & last online indicators  
+**Description:**  
+Within a chat, there will be an indicator if the other person has seen your message. Additionally, on all profiles, there will be some sort of indication as to if they are online, and if they are offline, for how long. 
+**Reasoning:**  
+Read receipts are key for detecting ghosting since you can tell if someone has read your message and chosen not to respond. Last online indicators allow you to detect a stale match, as well as avoid matching with people that are not actively using the app. 
 
 # Marketing Strategy:
 
@@ -69,6 +85,16 @@ Unmatching people will be far more common on this platform than in other apps be
 
 # Tech Stack
 
-### Frontend:
+### Frontend:  
+* Flutter
+* Riverpods
 ### API services:
+* NodeJS
+* Express
+* pg
 ### Backend:
+* postgres
+* swarmpit
+* authelia
+### Code/version management:
+* github
