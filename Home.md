@@ -2,6 +2,9 @@
 
 The purpose of this organization is to develop and maintain a non-profit dating application. It's a community-built response to the greed of current dating apps, and their ineffectiveness.
 
+Read more in our [Mission Statement](https://github.com/PullDating/Org/wiki/Mission-Statement)    
+And see our [Organizational Principles](https://github.com/PullDating/Org/wiki/Organizational-Principles)  
+
 Check out our social media and communities:   
 [Discord](https://discord.gg/PtwBqwtAJw)  
 [Reddit](https://www.reddit.com/r/PullDating/)
