@@ -9,4 +9,6 @@ Check out our social media and communities:
 [Discord](https://discord.gg/PtwBqwtAJw)  
 [Reddit](https://www.reddit.com/r/PullDating/)
 
+To propose an idea, look if it's already been suggested in [Discussions](https://github.com/PullDating/Org/discussions), otherwise feel free to add a discussion post. 
+
 If you intend to contribute to the technical aspects of the project, see the [Technical Documentation](https://github.com/PullDating/Org/wiki/Technical-Documentation-Root)
