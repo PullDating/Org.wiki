@@ -106,6 +106,10 @@ some kind of indicator if the other person has seen your message. Additionally o
 ### Option for sexual experience
 - An option for how sexually experienced / open you are.
 
+
+### Suggested first dates:
+Similar to tinder where you can post the date you want to go on and people can opt to join you for that specific activity. 
+
 ### Block Based Profiles
 - There is a modern explosion in "block"-based apps like Notion which allow you to create multiple types of formatting and content on pages, and often rearrange these "blocks" easily. These interactions are increasingly familiar to people, there are now literally hundreds of document-oriented apps that do this (in addition to Notion, there is the very popular Craft Docs, and many more). There are even free and open source editor components that implement these functions with a minimum of effort. 
 If done well, these capabilities can give people a sense of agency and ownership over their content. In the context of a dating app, most of which end up with quite boring and undifferentiated profiles, it could be a nice way to let people take "ownership" of their profiles beyond just customizing the content and photos. It could be of benefit both for the user creating the page, and potential visitors getting to see a more unique and interesting representation of that person.
