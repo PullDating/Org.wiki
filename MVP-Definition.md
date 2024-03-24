@@ -1,3 +1,7 @@
+The goal of the Minimum Viable Product is to provide a functional replacement to the basic elements of a dating application, without the for-profit motive. This will consist of a relatively similar frontend, with a backend matching algorithm that isn't designed to hook users. All we need to do is remove the intentional manipulation on the backend. 
+
+We don't have to reinvent the wheel here, existing apps have the majority of the desired functionality, so it makes sense to start with a decent one as a base. Start by copying Hinge UI and then remove/add elements. Then make our own design and backend. 
+
 User Journey
 - person signs up for application
 - goes to profile creation, and makes their profile
@@ -6,9 +10,6 @@ User Journey
 - get match
 - chats with match
 - leaves app
-
-start by copying Hinge UI and then remove/add elements. Then make our own design and backend. 
-
 
 Overall Structure: 
 
@@ -26,7 +27,7 @@ Profile Elements: Consider referencing apps that do a good job ex Hinge/OkCupid.
 
 
 
-## Matching Algorithm: 
+## Matching Algorithm:
 
 - do we push people that liked you higher in the stack? Or put them in another stack so that they are visible? 
 - what is the best database engine for distance queries and filtering. 
