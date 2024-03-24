@@ -103,7 +103,7 @@ Profile Elements: Consider referencing apps that do a good job ex Hinge/OkCupid.
 - each person is in a grid square of NxN, then there are 8 grids around theirs. So when you do the distance calc, you simply match based on the Union of your grid and the 8 surrounding grids
 
 
-# Routes:
+# Routes (Screens):
 A route within the Flutter application refers to a specific page in the app. We will define each page for the MVP and it's desired function. 
 ### "/login"
 Login flow for the app.
