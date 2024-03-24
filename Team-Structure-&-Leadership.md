@@ -7,9 +7,9 @@ Note: most of these are empty now because elections haven't happened. Please app
 * Project Maintainer: Will D.
 * Board:
 >* Will D.
-* UI lead: Vacant
-* Backend Lead: Vacant
-* Community Lead: Vacant
+* UI leads: Vacant
+* Backend Leads: Vacant
+* Community Leads: AJ
 
 A full list of other contributors can be found in the [Teams section of the github org](https://github.com/orgs/PullDating/teams)
 
