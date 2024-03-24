@@ -24,6 +24,9 @@ Flutter + Dart
 > * Cross platform   
 > * Supported by Google  
 > * Other option would be ReactNative.   
+
+Libraries: 
+* GoRouter: Recommended by the flutter team for applications that want complex navigation. 
  
 Android Studio:
 > * Works well with flutter
