@@ -18,6 +18,8 @@ REST api between them.
 
 
 # Features (with reasoning):
+
+- constructive anonymous feedback? 
 - comment system like hinge.
 - limiting number of concurrent matches? 
 
@@ -43,6 +45,8 @@ In order to support filtering, people will need to add more to their profiles. T
 - Extensive reporting system / user moderation? 
 
 "Red Flag" system where it shows problems that they have been reported for. 
+
+also things like all phhotos are group photos, face is hard to see etc. 
 
 Unmatching people will be far more common on this platform than in other apps because it is required in order to match with new people. This gives the opportunity for some very valuable feedback. When unmatching, there will of course be the option to report a person for really negative behaviour. However, on our app, there will also be options that are softer and allow more nuance. There will be a feedback mechanism to report things that are not "reportable", but still negative, such as ghosting, gaslighting, being pushy, etc. There will also be ways to give constructive criticism from a preset list so that the person being unmatched has some way to learn and improve their behaviour. Additionally, when unmatched, there must be a feedback system for that person to respond in kind, otherwise, it would result in a race to be the first to report in some situations. All this feedback will be invaluable for the algorithm to determine which users are good fits for others, and to remove bad actors from the system.
 
