@@ -1,0 +1,3 @@
+If we ever do incorporate, maybe we could have an anti-greed clause that will limit the amount that any employee (including the CEO) can make more than a certain percentage of the average of all the other employees (say 500% or something, meaning they couldn't make more than 5x, so if the average makes 60,000, then no other employee can make more than 300,000). - Will
+
+Once we have a good user base, put out an open call to researchers and universities for psychological studies based on our application, to further research in the space. - Will
