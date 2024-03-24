@@ -9,6 +9,7 @@ User Journey
 
 start by copying Hinge UI and then remove/add elements. Then make our own design and backend. 
 
+
 Overall Structure: 
 
 Flutter
@@ -18,6 +19,9 @@ REST api between them.
 
 
 # Features (with reasoning):
+
+
+
 
 - constructive anonymous feedback? 
 - comment system like hinge.
