@@ -7,6 +7,7 @@ Note: most of these are empty now because elections haven't happened. Please app
 * Project Maintainer: Will D.
 * Board:
 >* Will D.
+>* Charlie
 * UI leads: Vacant
 * Backend Leads: Vacant
 * Frontend Leads: Vacant
