@@ -9,6 +9,7 @@ Note: most of these are empty now because elections haven't happened. Please app
 >* Will D.
 * UI leads: Vacant
 * Backend Leads: Vacant
+* Frontend Leads: Vacant
 * Community Leads: AJ
 
 A full list of other contributors can be found in the [Teams section of the github org](https://github.com/orgs/PullDating/teams)
@@ -23,6 +24,9 @@ Final say on project direction in case board is split. Has admin level access to
 
 ### UI Lead:
 The UI Lead is in charge of design aspects of the project, including the user interface design and frontend development. They require both design and technical knowledge. The UI Lead attempts to construct a UI inline with the direction provided by the board. 
+
+### Frontend Lead: 
+The frontend lead is responsible for managing application development to meet the design specified by the UX/UI team. This involves using frontend programming libraries, deployment of application on play/app store, and delegation of related tasks.   
 
 ### Backend Lead: 
 The Backend Lead is in charge of the business logic of the application, and backend development. This involves decisions regarding server implementation, databases, and orchestration. 
